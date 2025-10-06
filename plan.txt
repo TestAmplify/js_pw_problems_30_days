@@ -1,0 +1,13 @@
+//1.
+//2.
+//3.
+//4.
+//5.
+//6.
+//7.
+//8.
+//9.
+//10.
+
+day_5_variables_data_types
+day_6_operators_conditionals_problems.js day_7_Loops_functions_problems.js day_8_arrays_objects_problems.js day_9_dom_manipulation_problems.js day_10_event_handling_problems.js day_11_es_plus_features_problems.js
